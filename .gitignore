@@ -1,0 +1,78 @@
+# Compiled files
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# IDE files
+.idea/
+*.iml
+*.iws
+*.ipr
+.settings/
+.project
+.classpath
+.vscode/
+.factorypath
+
+# Test outputs
+test-output/
+surefire-reports/
+test-output/
+*.log
+logs/
+
+# Screenshots
+screenshots/
+*.png
+*.jpg
+*.jpeg
+
+# Reports
+reports/
+extent-report/
+*.html
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.swp
+*.~
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Secret files
+secrets.properties
+credentials.properties
+
+# Chrome Driver
+chromedriver.exe
+chromedriver
+geckodriver.exe
+geckodriver
+msedgedriver.exe
+msedgedriver
+
+# Logs
+*.log
+logs/
+
+# Local configuration
+config-local.properties
